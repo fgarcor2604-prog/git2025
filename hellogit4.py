@@ -1,2 +1,4 @@
 print("Cambios en paralelo con rama de incidencias")
-print("Esto va a provocar un conflicto")
+print("Cambio final tras merge con main")
+print("Esto es un cambio")
+
